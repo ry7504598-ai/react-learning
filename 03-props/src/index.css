@@ -1,0 +1,51 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+.card{
+height: 100%;
+width: 100%;
+display: flex;
+justify-content: space-betweenS;
+}
+
+.parent{
+  height: 100%px;
+  width: 40%;
+ border: 2px solid gold;
+ text-align: center;
+ margin-top: 20px;
+margin-left: 50px;
+}
+.parent img{
+   height: 100px;
+  width: 100%;
+  object-fit: cover;
+}
+.child1{
+  height: 100px;
+  width: 100%;
+  border-bottom: 2px solid blueviolet;
+  
+}
+.child1 img{
+  height: 100px;
+  width: 100%;
+  object-fit: cover;
+}
+.child2{
+  height: 100px;
+  width: 100%;
+  border-bottom: 2px solid rgb(115, 1, 223);
+
+}
+.child2 img{
+  height: 100px;
+  width: 100%;
+  object-fit: cover;
+}

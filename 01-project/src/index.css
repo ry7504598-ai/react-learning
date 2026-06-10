@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+.parent{
+  height: 100vh;
+  width: 100%;
+  background-color: black;
+  padding: 20px;
+
+}
+.card{
+  height: 430px;
+  width: 300px;
+  background-color: white;
+  
+  border-radius: 10px;
+
+}
+.upper{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.upper button{
+  padding: 3px 8px;
+  font-size: 13px;
+  color: white;
+  border: solid  #dadada0a;
+  border-radius: 15px ;
+  background-color: rgba(94, 201, 94, 0.925);
+}
+
+.middle img{
+height: 140px;
+width: 140px;
+border: 2px solid #dadada;
+border-radius: 50%;
+object-fit: cover;
+margin: 0 78px;
+margin-bottom: 10px;
+}
+.middle h2{
+  margin: 0px 74px;
+
+}
+.middle h4{
+  font-size: 12px;
+  margin:  0px 100px;
+  color: #C0C0C0;
+}
+.middle h5{
+  margin: 0px 105px;
+  font-size: 12px;
+  color: rgba(0, 191, 255, 0.507);
+}
+.bottom{
+  display: flex;
+  margin: 5px;
+  justify-content: space-between;
+  padding: 10px;
+}
+.bottom button{
+  border-radius: 20px;
+   border: solid  #dadada8e;
+  background-color: white;
+  padding: 8px 12px;
+  font-size: 11px;
+ 
+}
+.para p{
+  font-size: 9px;
+  padding: 0px 16px;
+  text-align: center;
+  color: #C0C0C0;
+  margin-bottom: 10px;
+}
+.para button{
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: white;
+  font-size: 15px;
+font-weight: 700;
+color: black;
+cursor: pointer;
+
+  
+  
+}
+
+
+
+ .para button:hover {
+  background-color: #001694; 
+  color: white;
+}
+

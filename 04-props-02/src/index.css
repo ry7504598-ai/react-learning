@@ -1,0 +1,42 @@
+*{
+  margin: 0;
+  padding: 0;
+ 
+  box-sizing: border-box;
+
+}
+html,body{
+ height: 100%;
+  width: 100%;
+  color: white;
+}
+.parent{
+  padding: 20px;
+  display: flex;
+   flex-wrap: wrap;
+}
+.child{
+  width: 300px;
+  border: 1px solid white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  background-color: #36f0d1;
+}
+.child p {
+  margin: 20px ;
+}
+.child img{
+  height: 140px;
+  width: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  
+}
+.child button{
+  padding: 10 20px;
+  background-color: white;
+  
+  border: none;
+  border-radius: 5px;
+}

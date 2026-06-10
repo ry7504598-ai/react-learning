@@ -1,0 +1,24 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+body{
+  height: 100%;
+  width: 100%;
+}
+button{
+  padding: 10px 20px;
+  font-size: 20px;
+  cursor: pointer;
+  margin: 20px;
+}
+h1{
+  background-color: rgb(160, 159, 159);
+  width: fit-content;
+  font-size: 100px;
+  padding: 20px 100px;
+  margin: 20px;
+  border-radius: 10px;
+}
